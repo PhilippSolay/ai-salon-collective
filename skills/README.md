@@ -23,6 +23,6 @@ cp -r <skill-name> /path/to/project/.claude/skills/     # project-scoped
 ## Index
 
 <!-- Add your skill: | name | one-line description | maturity | -->
-| Skill | What it does | Maturity |
-|---|---|---|
-| _(none yet — be the first)_ | | |
+| Skill | What it does | Author | Maturity |
+|---|---|---|---|
+| [loop-builder](loop-builder/) | Turn any goal into a safe, stoppable agent loop prompt (Trigger·Inspect·Action·Verify·Stop) | [@PhilippSolay](https://github.com/PhilippSolay) | tested |

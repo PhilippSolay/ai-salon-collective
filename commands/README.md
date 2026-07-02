@@ -17,6 +17,6 @@ cp <cmd>.md /path/to/project/.claude/commands/     # project-scoped
 
 ## Index
 
-| Command | What it does | Maturity |
-|---|---|---|
-| _(none yet)_ | | |
+| Command | What it does | Author | Maturity |
+|---|---|---|---|
+| [`/loop-builder`](loop-builder.md) | Interview → pasteable agent loop prompt (slash-command form of the [loop-builder skill](../skills/loop-builder/)) | [@PhilippSolay](https://github.com/PhilippSolay) | tested |

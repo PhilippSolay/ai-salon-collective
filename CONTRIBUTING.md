@@ -10,8 +10,9 @@ Thanks for adding to the salon library. The goal is **low friction, high trust, 
 2. **Copy the template.** Each folder has a `_template` — start from it so metadata and shape are consistent.
 3. **Fill it in**, including the [metadata block](STRUCTURE.md#metadata-block-required-on-every-contribution). Set `maturity` honestly.
 4. **Scrub secrets** (see below). This is the one hard rule.
-5. **One contribution per PR.** Keeps review fast and history clean. Small is beautiful.
-6. **Open a PR.** Fill the PR template. One approval → merge to `main` (protected branch).
+5. **Index it.** Add a row to **The Library** table in [README.md](README.md#-the-library) and to the folder's own `README.md` index.
+6. **One contribution per PR.** Keeps review fast and history clean. Small is beautiful.
+7. **Open a PR.** Fill the PR template. One approval → merge to `main` (protected branch).
 
 Improving someone else's artifact? Same flow — edit it, bump `updated`, add yourself to `author` (e.g. `alice, then bob`). Credit compounds.
 
@@ -53,6 +54,7 @@ A reviewer approves when:
 - [ ] Naming follows conventions; filename matches invocable name (for skills/agents/commands).
 - [ ] Skills: `SKILL.md` `name` matches the folder name.
 - [ ] Reads clearly; a stranger could use it.
+- [ ] Listed in [The Library](README.md#-the-library) + the folder's README index.
 - [ ] One contribution, scoped PR.
 
 CRITICAL (secrets, broken skill that could damage a repo) blocks merge. Everything else is a comment, not a gate — leave it better, ship it.

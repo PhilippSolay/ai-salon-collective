@@ -14,6 +14,7 @@
 - [ ] Naming follows [conventions](../STRUCTURE.md#naming-conventions) (skills: folder name == `SKILL.md` `name`)
 - [ ] **No secrets / API keys / private data** — placeholders are obvious fakes
 - [ ] `maturity` set honestly (draft / tested / battle-tested)
+- [ ] Added a row to [The Library](../README.md#-the-library) + the folder's README index
 - [ ] One contribution, scoped PR
 
 ## Notes for reviewer
