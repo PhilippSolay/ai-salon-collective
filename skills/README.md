@@ -25,4 +25,8 @@ cp -r <skill-name> /path/to/project/.claude/skills/     # project-scoped
 <!-- Add your skill: | name | one-line description | maturity | -->
 | Skill | What it does | Author | Maturity |
 |---|---|---|---|
+| [deep-review](deep-review/) | Staged, gated pre-merge pipeline — static gates, cross-lineage (Codex) adversarial review, tests + evals, bounded fix loop | [@PhilippSolay](https://github.com/PhilippSolay) | tested |
+| [go-agentic](go-agentic/) | Bootstrap the agentic substrate into any repo (playbook + CLAUDE.md skeleton + format hook), minimum-useful-first | [@PhilippSolay](https://github.com/PhilippSolay) | tested |
+| [large-codebase](large-codebase/) | Scope Claude to one part of a big repo/monorepo — audits, then applies only the context levers the repo earns | [@PhilippSolay](https://github.com/PhilippSolay) | tested |
 | [loop-builder](loop-builder/) | Turn any goal into a safe, stoppable agent loop prompt (Trigger·Inspect·Action·Verify·Stop) | [@PhilippSolay](https://github.com/PhilippSolay) | tested |
+| [remember-conversation](remember-conversation/) | Distill the current conversation into a recall-optimized memory note saved to Obsidian (needs Obsidian MCP) | [@PhilippSolay](https://github.com/PhilippSolay) | tested |

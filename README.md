@@ -13,7 +13,7 @@ If a thing saved you time, add it. If you made it better, send it back.
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Style: Claude-Code-first](https://img.shields.io/badge/Claude--Code-first-8A63D2.svg)](STRUCTURE.md)
-[![Contributions](https://img.shields.io/badge/contributions-1-orange.svg)](#-the-library)
+[![Contributions](https://img.shields.io/badge/contributions-6-orange.svg)](#-the-library)
 
 [**Browse the library**](#-the-library) · [**Quickstart**](#-quickstart) · [**Contribute**](CONTRIBUTING.md) · [**Structure guide**](STRUCTURE.md)
 
@@ -29,9 +29,14 @@ Everything the salon has shared so far. _(Adding something? Drop a row here — 
 
 | Contribution | Type | What it does | Author | Status |
 |---|---|---|---|---|
+| [**commit-push-pr**](commands/commit-push-pr.md) | ⌨️ Command | Commit all changes, push, and open a **pull request** in one shot — branches off `main` first if needed. | [@PhilippSolay](https://github.com/PhilippSolay) | 🛡️ battle-tested |
+| [**deep-review**](skills/deep-review/) | 🧩 Skill | Staged, **gated** pre-merge pipeline — static gates → cross-lineage (Codex) adversarial review → tests + evals → a bounded fix loop. Rigor scales to blast radius. | [@PhilippSolay](https://github.com/PhilippSolay) | ✅ tested |
+| [**go-agentic**](skills/go-agentic/) | 🧩 Skill&nbsp;+&nbsp;⌨️&nbsp;Command | Bootstraps the **agentic substrate** into any repo (playbook + CLAUDE.md skeleton + format hook). Minimum-useful-first — makes you earn the rest with real signal. | [@PhilippSolay](https://github.com/PhilippSolay) | ✅ tested |
+| [**large-codebase**](skills/large-codebase/) | 🧩 Skill | Scopes Claude to **one part** of a big repo/monorepo. Audits first, then applies only the context levers the repo actually earns. | [@PhilippSolay](https://github.com/PhilippSolay) | ✅ tested |
 | [**loop-builder**](skills/loop-builder/) | 🧩 Skill&nbsp;+&nbsp;⌨️&nbsp;Command | Turns any goal into a safe, stoppable **agent loop prompt** — Trigger · Inspect · Action · Verify · Stop, with hard stopping conditions and a state file. | [@PhilippSolay](https://github.com/PhilippSolay) | ✅ tested |
+| [**remember-conversation**](skills/remember-conversation/) | 🧩 Skill&nbsp;+&nbsp;⌨️&nbsp;Command | Distills the conversation into a **recall-optimized memory note** saved to Obsidian — built to be re-loaded by an agent later (needs Obsidian MCP). | [@PhilippSolay](https://github.com/PhilippSolay) | ✅ tested |
 
-<sub>⌛ _Be the first to fill an empty shelf — agents, prompts, MCP recipes, guides and research are all wide open._</sub>
+<sub>⌛ _Empty shelves are still open — agents, prompts, MCP recipes, guides and research are all wide open._</sub>
 
 ---
 
@@ -43,7 +48,7 @@ Everything the salon has shared so far. _(Adding something? Drop a row here — 
 
 ### 🧩 [`skills/`](skills/)
 Agent Skills — `SKILL.md` folders Claude Code loads on demand.
-**`1`** shared
+**`5`** shared
 
 ### 🤖 [`agents/`](agents/)
 Subagents — focused system prompts + tool scopes.
@@ -51,7 +56,7 @@ Subagents — focused system prompts + tool scopes.
 
 ### ⌨️ [`commands/`](commands/)
 Slash commands you invoke as `/name`.
-**`1`** shared
+**`4`** shared
 
 ### 🔌 [`mcp/`](mcp/)
 MCP server recipes — setup + useful tool combos.
