@@ -1,0 +1,28 @@
+# Secrets & local config — NEVER commit these
+.env
+.env.*
+*.pem
+*.key
+*_secret*
+*credentials*
+.claude/settings.local.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencies / build (in case someone adds runnable examples)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
