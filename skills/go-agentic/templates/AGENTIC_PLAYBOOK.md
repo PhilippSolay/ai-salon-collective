@@ -1,6 +1,6 @@
 # Agentic Coding Playbook
 
-> Plan more than you think. Verify everything that ships. Capture every mistake.
+> Verify everything that ships. Capture every mistake.
 > Stay in your worktree. Push back when something's wrong. Escalate when ambiguous.
 
 Drop this file at the root of any project as `AGENTIC_PLAYBOOK.md`. Reference it from each
@@ -27,13 +27,23 @@ orchestrator across many parallel sessions in their sidebar.
 
 **Quality and verification compound.** Speed without verification is debt that ships to
 users. An hour on substrate (plans, evals, rules, subagents, hooks) pays back across the
-next ten hours of building. Default to substrate first when in doubt.
+next ten hours of building.
+
+**On substrate** *(revised 2026-07-30 — this used to read "default to substrate first when in
+doubt", which is what produced a 15,000-word always-loaded manual):* substrate that loads
+**conditionally** is close to free; substrate that loads **universally** is taxed on every
+request in every session forever. Build the conditional kind freely — a path-scoped rule, a
+skill, a hook, a subagent. Think hard before adding a single line to an always-loaded file,
+and prefer moving something out to adding something in.
 
 ---
 
 ## 2. Core principles
 
-1. **Plan before executing.** Pour energy into the plan. Implementation should be boring.
+1. **Plan when you want the artifact** *(revised 2026-07-30)*. Claude 5 generation models plan
+   implicitly; an explicit plan step is no longer a correctness requirement, and forcing one on
+   well-scoped work is pure overhead. Write a plan when the approach should be reviewed before
+   code exists, or when sequencing across subsystems is the hard part. Not as a ritual.
 2. **Verify before committing.** Every change has a runnable verification path.
 3. **Capture every mistake.** When a reviewer catches anything, the rule lands in
    CLAUDE.md as the **first commit** of the fix — before the code change.
